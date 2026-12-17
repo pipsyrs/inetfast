@@ -3,6 +3,13 @@
 All notable changes to iNetFast are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 The Indonesian version is [CHANGELOG.id.md](CHANGELOG.id.md). Every release needs a section in both files: the release notes and the in-app "What's new" are built from them.
 
+## [0.1.1] - 2026-12-17
+
+### Changed
+- iNetFast moved to a new home: <https://github.com/pipsyrs/inetfast>.
+- Updates are now signed with a new key. Install this version before any later one: version 0.1.0 can only update automatically to 0.1.1.
+- Development builds only run; they no longer install anything on the system.
+
 ## [0.1.0] - 2026-12-07
 
 ### Added

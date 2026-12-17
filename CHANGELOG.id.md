@@ -3,6 +3,13 @@
 Semua perubahan penting iNetFast dicatat di sini. Formatnya mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/) dan penomoran versi mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 Versi bahasa Inggris ada di [CHANGELOG.md](CHANGELOG.md).
 
+## [0.1.1] - 2026-12-17
+
+### Diubah
+- iNetFast pindah ke alamat baru: <https://github.com/pipsyrs/inetfast>.
+- Pembaruan kini ditandatangani dengan kunci baru. Pasang versi ini sebelum versi berikutnya: versi 0.1.0 hanya bisa memperbarui otomatis ke 0.1.1.
+- Build pengembangan hanya dijalankan; tidak lagi memasang apa pun di sistem.
+
 ## [0.1.0] - 2026-12-07
 
 ### Ditambahkan

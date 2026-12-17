@@ -4,3 +4,6 @@ target/
 *.key
 .env
 src-tauri/gen/
+
+# Release signing key: never commit
+.inetfast/

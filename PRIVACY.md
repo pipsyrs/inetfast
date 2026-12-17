@@ -21,4 +21,4 @@ These are used only to start that download, so that downloads which need a login
 
 ## Contact
 
-Questions: <https://github.com/Kovra-Labs/inetfast/issues>
+Questions: <https://github.com/pipsyrs/inetfast/issues>

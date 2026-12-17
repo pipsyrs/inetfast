@@ -53,7 +53,7 @@
   },
   "plugins": {
     "updater": {
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEVFOEREODBFRDlGNDJEMDgKUldRSUxmVFpEdGlON210dlZRYkdycnpWeDhjV21PUDdDZzE1TC9KY1Z6aHVVYS84aXJLaXVtRkkK",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDk2QUZFODZFQUY1NEY0ODQKUldTRTlGU3ZidWl2bG0xMlhDVmZiN2JwZVpHZVlzS0VneFRIL2crTmtmY3lVa2dCeTIxamt5SWgK",
       "endpoints": [
         "https://github.com/__GITHUB_REPOSITORY__/releases/latest/download/latest.json"
       ],

@@ -76,8 +76,8 @@ extension ──native messaging──▶ inetfast (host mode, same binary)
 
 ## Releasing
 
-1. Generate the updater signing key once with `cargo tauri signer generate -w ~/.tauri/inetfast.key`, then put the public key into `src-tauri/tauri.conf.json` → `plugins.updater.pubkey`.
-2. Add these repository secrets: `TAURI_SIGNING_PRIVATE_KEY` (the content of the key file) and `TAURI_SIGNING_PRIVATE_KEY_PASSWORD`. For the Firefox add-on also add `AMO_API_KEY` and `AMO_API_SECRET` (see [docs/publishing-firefox.md](docs/publishing-firefox.md)).
+1. The updater signing key lives in `.inetfast/inetfast.key` (git-ignored; keep a backup outside this machine). Its public key is in `src-tauri/tauri.conf.json` → `plugins.updater.pubkey`. To create a key: `npx @tauri-apps/cli signer generate -w .inetfast/inetfast.key`.
+2. Repository secrets: `TAURI_SIGNING_PRIVATE_KEY_V2` (the content of `.inetfast/inetfast.key`, no password). `TAURI_SIGNING_PRIVATE_KEY` is the previous key and signs only v0.1.1, the release that moves v0.1.0 installs to the new key; delete it once v0.1.1 is published. For the Firefox add-on also add `AMO_API_KEY` and `AMO_API_SECRET` (see [docs/publishing-firefox.md](docs/publishing-firefox.md)).
 3. Bump the version in `src-tauri/Cargo.toml` and add a section for it to **both** `CHANGELOG.md` and `CHANGELOG.id.md` (a test fails otherwise), then push a tag such as `v0.1.0`. The workflow builds Windows and Linux installers, creates a draft release whose notes (also shown in the app's update dialog) come from the changelogs, with `latest.json` for the updater, attaches the Chrome and Firefox extension zips, and submits the Firefox add-on to addons.mozilla.org.
 4. The extension has its own version. Bump `extension/manifest.json` only when `extension/` changes; an unchanged version is skipped on AMO.
 
